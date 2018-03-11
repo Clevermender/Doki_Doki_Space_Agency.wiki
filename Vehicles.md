@@ -4,4 +4,4 @@ Probe - Space only, survey the space above the planets and get data on the trip 
 
 Lander - Surface only, Survey a small area on a planet, more information, less data.
 
-Rover - Surface only - Survey a massiv area, get less information, but more data.
+Rover - Surface only - Survey a massive area, get less information, but more data.
