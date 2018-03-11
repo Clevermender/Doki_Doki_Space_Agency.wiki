@@ -12,3 +12,8 @@ Sayori is the physicist of the agency, she will be working with planning the tri
 Yuri - Guidence and Communication.
 Yuri is the one to “speak” with the active vehicle, she will be working with controlling the vehicle and monitoring the vehicle status. She will almost always be in the mission control, spending most of the time alone.
 Her route be the most informative, and possibly the longest.
+
+Natsuki - System and Engineering.
+Natsuki is the lead engineer of the agency, the one tasked with building the vehicles and rockets.
+She will either be the one with the most work to do or the one with the least work to do.
+Her route will maybe be as long as Yuri’s possibly will be.
