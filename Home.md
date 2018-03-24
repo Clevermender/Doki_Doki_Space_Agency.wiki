@@ -1,2 +1,2 @@
 # DDSA
-The DDSA mod, or Doki Doki Space Agency, is a fan made mod for the popular visual novel, Doki Doki Literature Club.
+The DDSA mod, or Doki Doki Space Agency, is a fan made mod for the popular visual novel, Doki Doki Literature Club!.
