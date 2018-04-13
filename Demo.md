@@ -1,2 +1,2 @@
 The demos of the mod will be smaller parts of the whole demo, 2 days per release, this will give us more time.
-The demo will be composed of a smaller launch, into earth orbit, routes will begin to split in the first demo, and I plan to keep the route as “autonomous” as possible, meaning that you will not have the sam scene for every route. This will be potentially be changed.
+The demo will be composed of a smaller launch, into earth orbit, routes will begin to split in the first demo, and I plan to keep the route as “autonomous” as possible, meaning that you will not have the same scene for every route. This will be potentially be changed.
